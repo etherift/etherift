@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="146" viewBox="0 0 430 146" role="img" aria-label="Meshery open-source contribution">
+  <title>Meshery open-source contribution</title>
+  <defs>
+    <pattern id="pixgrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1A2538" stroke-width="0.6" opacity="0.45"/>
+    </pattern>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.38; } }
+    @keyframes ledA { 0%, 60% { opacity: 1; } 61%, 80% { opacity: 0.2; } 81%, 100% { opacity: 1; } }
+    @keyframes ledB { 0%, 30% { opacity: 0.25; } 31%, 75% { opacity: 1; } 76%, 100% { opacity: 0.25; } }
+    @keyframes ledC { 0%, 45% { opacity: 0.9; } 46%, 62% { opacity: 0.15; } 63%, 100% { opacity: 0.9; } }
+    @keyframes scan { 0% { transform: translateX(-140px); } 100% { transform: translateX(980px); } }
+    .cursor { animation: blink 1.05s steps(1, end) infinite; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    .led-a { animation: ledA 2.1s infinite; }
+    .led-b { animation: ledB 1.7s infinite; }
+    .led-c { animation: ledC 2.9s infinite; }
+    
+  </style>
+  
+  <rect x="1" y="1" width="428" height="144" rx="11" fill="#0F1624" stroke="#2A3B56" stroke-width="1.3"/>
+  <rect x="1" y="1" width="428" height="144" rx="11" fill="url(#pixgrid)" opacity="0.28"/>
+  <g shape-rendering="crispEdges" opacity="0.72"><rect x="6" y="6" width="7" height="2" fill="#34D399"/><rect x="6" y="6" width="2" height="7" fill="#34D399"/><rect x="417" y="6" width="7" height="2" fill="#34D399"/><rect x="422" y="6" width="2" height="7" fill="#34D399"/><rect x="6" y="138" width="7" height="2" fill="#34D399"/><rect x="6" y="133" width="2" height="7" fill="#34D399"/><rect x="417" y="138" width="7" height="2" fill="#34D399"/><rect x="422" y="133" width="2" height="7" fill="#34D399"/></g>
+  <rect x="18" y="38" width="60" height="60" rx="8" fill="#0A101B" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+  <g shape-rendering="crispEdges"><rect x="40" y="45" width="4" height="4" fill="#00F5FF"/><rect x="44" y="45" width="4" height="4" fill="#00F5FF"/><rect x="48" y="45" width="4" height="4" fill="#00F5FF"/><rect x="52" y="45" width="4" height="4" fill="#00F5FF"/><rect x="32" y="49" width="4" height="4" fill="#00F5FF"/><rect x="36" y="49" width="4" height="4" fill="#00F5FF"/><rect x="40" y="49" width="4" height="4" fill="#34D399"/><rect x="44" y="49" width="4" height="4" fill="#34D399"/><rect x="48" y="49" width="4" height="4" fill="#34D399"/><rect x="52" y="49" width="4" height="4" fill="#34D399"/><rect x="56" y="49" width="4" height="4" fill="#00F5FF"/><rect x="60" y="49" width="4" height="4" fill="#00F5FF"/><rect x="28" y="53" width="4" height="4" fill="#00F5FF"/><rect x="32" y="53" width="4" height="4" fill="#34D399"/><rect x="40" y="53" width="4" height="4" fill="#00F5FF"/><rect x="44" y="53" width="4" height="4" fill="#00F5FF"/><rect x="48" y="53" width="4" height="4" fill="#00F5FF"/><rect x="52" y="53" width="4" height="4" fill="#00F5FF"/><rect x="60" y="53" width="4" height="4" fill="#34D399"/><rect x="64" y="53" width="4" height="4" fill="#00F5FF"/><rect x="24" y="57" width="4" height="4" fill="#00F5FF"/><rect x="28" y="57" width="4" height="4" fill="#34D399"/><rect x="36" y="57" width="4" height="4" fill="#00F5FF"/><rect x="44" y="57" width="4" height="4" fill="#F59E0B"/><rect x="48" y="57" width="4" height="4" fill="#F59E0B"/><rect x="56" y="57" width="4" height="4" fill="#00F5FF"/><rect x="64" y="57" width="4" height="4" fill="#34D399"/><rect x="68" y="57" width="4" height="4" fill="#00F5FF"/><rect x="24" y="61" width="4" height="4" fill="#00F5FF"/><rect x="36" y="61" width="4" height="4" fill="#00F5FF"/><rect x="40" y="61" width="4" height="4" fill="#F59E0B"/><rect x="44" y="61" width="4" height="4" fill="#F59E0B"/><rect x="48" y="61" width="4" height="4" fill="#F59E0B"/><rect x="52" y="61" width="4" height="4" fill="#F59E0B"/><rect x="64" y="61" width="4" height="4" fill="#00F5FF"/><rect x="68" y="61" width="4" height="4" fill="#00F5FF"/><rect x="24" y="65" width="4" height="4" fill="#00F5FF"/><rect x="32" y="65" width="4" height="4" fill="#34D399"/><rect x="36" y="65" width="4" height="4" fill="#34D399"/><rect x="44" y="65" width="4" height="4" fill="#F59E0B"/><rect x="48" y="65" width="4" height="4" fill="#F59E0B"/><rect x="56" y="65" width="4" height="4" fill="#34D399"/><rect x="60" y="65" width="4" height="4" fill="#34D399"/><rect x="68" y="65" width="4" height="4" fill="#00F5FF"/><rect x="24" y="69" width="4" height="4" fill="#00F5FF"/><rect x="32" y="69" width="4" height="4" fill="#34D399"/><rect x="36" y="69" width="4" height="4" fill="#34D399"/><rect x="44" y="69" width="4" height="4" fill="#F59E0B"/><rect x="48" y="69" width="4" height="4" fill="#F59E0B"/><rect x="56" y="69" width="4" height="4" fill="#34D399"/><rect x="60" y="69" width="4" height="4" fill="#34D399"/><rect x="68" y="69" width="4" height="4" fill="#00F5FF"/><rect x="24" y="73" width="4" height="4" fill="#00F5FF"/><rect x="36" y="73" width="4" height="4" fill="#00F5FF"/><rect x="40" y="73" width="4" height="4" fill="#F59E0B"/><rect x="44" y="73" width="4" height="4" fill="#F59E0B"/><rect x="48" y="73" width="4" height="4" fill="#F59E0B"/><rect x="52" y="73" width="4" height="4" fill="#F59E0B"/><rect x="64" y="73" width="4" height="4" fill="#00F5FF"/><rect x="68" y="73" width="4" height="4" fill="#00F5FF"/><rect x="24" y="77" width="4" height="4" fill="#00F5FF"/><rect x="28" y="77" width="4" height="4" fill="#34D399"/><rect x="36" y="77" width="4" height="4" fill="#00F5FF"/><rect x="44" y="77" width="4" height="4" fill="#F59E0B"/><rect x="48" y="77" width="4" height="4" fill="#F59E0B"/><rect x="56" y="77" width="4" height="4" fill="#00F5FF"/><rect x="64" y="77" width="4" height="4" fill="#34D399"/><rect x="68" y="77" width="4" height="4" fill="#00F5FF"/><rect x="28" y="81" width="4" height="4" fill="#00F5FF"/><rect x="32" y="81" width="4" height="4" fill="#34D399"/><rect x="40" y="81" width="4" height="4" fill="#00F5FF"/><rect x="44" y="81" width="4" height="4" fill="#00F5FF"/><rect x="48" y="81" width="4" height="4" fill="#00F5FF"/><rect x="52" y="81" width="4" height="4" fill="#00F5FF"/><rect x="60" y="81" width="4" height="4" fill="#34D399"/><rect x="64" y="81" width="4" height="4" fill="#00F5FF"/><rect x="32" y="85" width="4" height="4" fill="#00F5FF"/><rect x="36" y="85" width="4" height="4" fill="#00F5FF"/><rect x="40" y="85" width="4" height="4" fill="#34D399"/><rect x="44" y="85" width="4" height="4" fill="#34D399"/><rect x="48" y="85" width="4" height="4" fill="#34D399"/><rect x="52" y="85" width="4" height="4" fill="#34D399"/><rect x="56" y="85" width="4" height="4" fill="#00F5FF"/><rect x="60" y="85" width="4" height="4" fill="#00F5FF"/><rect x="40" y="89" width="4" height="4" fill="#00F5FF"/><rect x="44" y="89" width="4" height="4" fill="#00F5FF"/><rect x="48" y="89" width="4" height="4" fill="#00F5FF"/><rect x="52" y="89" width="4" height="4" fill="#00F5FF"/></g>
+  <text x="92" y="32" font-size="9" fill="#34D399" letter-spacing="1.2">// OPEN-SOURCE CONTRIBUTION</text>
+  <text x="92" y="57" font-size="17" font-weight="700" fill="#F1F5F9">Meshery (Layer5)</text>
+  <text x="92" y="77" font-size="11" fill="#CBD5E1">Contributed to <tspan fill="#00F5FF">meshery/meshery</tspan> (Go)</text>
+  <text x="92" y="95" font-size="10.5" fill="#94A3B8">PR #22910 · merged Nov 2026</text>
+  <rect x="92" y="108" width="84" height="20" rx="10" fill="#0D3B2E" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="134" y="121.5" font-size="9" font-weight="700" fill="#34D399" text-anchor="middle">● MERGED</text>
+  <text x="412" y="122" font-size="9.5" fill="#64748B" text-anchor="end">View PR #22910 ↗</text>
+    
+</svg>

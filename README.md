@@ -1,85 +1,74 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00F5FF&center=true&vCenter=true&width=750&lines=Backend+%26+Systems+Engineer;Building+systems+that+scale.;Go+%C2%B7+C%2B%2B+%C2%B7+PostgreSQL+%C2%B7+Java+%C2%B7+Python)](https://git.io/typing-svg)
-
-[![views](https://komarev.com/ghpvc/?username=Etherift&color=00f5ff&style=flat-square&label=Profile+Views)](https://github.com/Etherift)
-
----
-
-## ⚙️ Tech Stack
-
-**🔧 Languages & Backend**
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev)
-[![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)](https://spring.io/projects/spring-boot)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
-
-**🗄️ Database**
-
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
-
-**🔀 Message Brokers, Caching & IoT**
-
-[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com)
-[![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)](https://kafka.apache.org)
-[![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io)
-[![Valkey](https://img.shields.io/badge/Valkey-005C8A?style=for-the-badge&logo=valkey&logoColor=white)](https://valkey.io)
-[![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white)](https://mqtt.org)
-
-**🛠️ Tools, OS & Workflow**
-
-[![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-[![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Etherift)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org)
-[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://ubuntu.com)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com)
-
----
-
-# 🚀 Projects
-
-| Project | Role | Stack | Status |
-|:---|:---|:---|:---:|
-| **🎓 Chronicles-OJ** — UNTAN's Official Online Judge | Backend API (9-person team) | `Go` · `PostgreSQL` · `RabbitMQ` | 🟡 Active |
-| **☁️ REGtee Cloud** — IaaS/PaaS Platform | Backend (3-person team) | `Go` · `Proxmox` · `PostgreSQL` · `Valkey` · `RabbitMQ` · `SMTP` · `JWT` · `OAuth2` · `Local Payment Gateway` | 🟡 Active |
-| **🎓 Bootcamp Enrollment System** — PaaS Platform | Backend | `Go` · `PostgreSQL` · `SMTP` · `JWT` | 🟡 Active |
-
-> *80–90% of my backend system work is private / under NDA.*
-
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Etherift&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=7fff00&text_color=c9d1d9&rank_icon=github" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Etherift&layout=compact&langs_count=6&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9" height="165"/>
+  <img src="./assets/hero-banner.png" width="880" alt="Midnight pixel-art server room and workstation representing etherift" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Etherift&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00f5ff&ring=7fff00&fire=ff00aa&currStreakLabel=00f5ff&sideLabels=c9d1d9&dates=4a6572"/>
+  <img src="./assets/header-terminal.svg" width="880" alt="Andrean Stephanus (@etherift) — Backend, AI/RAG & CUDA Systems Engineer" />
+</p>
+
+<p align="center">
+  <img src="./assets/status-bar.svg" width="880" alt="Location: Pontianak UTC+7 · Informatics @ UNTAN · Open to Collaborate" />
+</p>
+
+<p align="center">
+  <a href="https://www.etherift.website"><img src="https://img.shields.io/badge/Portfolio-etherift.website-0891B2?style=flat-square&labelColor=0F1624&logo=googlechrome&logoColor=00F5FF" alt="Portfolio Website" /></a>
+  <a href="mailto:andreanstephanus@gmail.com"><img src="https://img.shields.io/badge/Email-andreanstephanus-059669?style=flat-square&labelColor=0F1624&logo=gmail&logoColor=34D399" alt="Email Andrean" /></a>
+  <a href="https://www.kaggle.com/andreanstephanus"><img src="https://img.shields.io/badge/Kaggle-andreanstephanus-0284C7?style=flat-square&labelColor=0F1624&logo=kaggle&logoColor=00F5FF" alt="Kaggle Profile" /></a>
+  <a href="https://github.com/etherift/Volta-Trai-Miner"><img src="https://img.shields.io/badge/CUDA-Volta--Trai--Miner-D97706?style=flat-square&labelColor=0F1624&logo=nvidia&logoColor=F59E0B" alt="Volta-Trai-Miner CUDA Release" /></a>
 </p>
 
 ---
 
-## 🏆 Trophies
+### `// SELECTED SYSTEMS`
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Etherift&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7"/>
-  </a>
+  <a href="https://www.etherift.website/en"><img src="./assets/card-luko.svg" width="49%" alt="Luko AI — Document-Grounded RAG Pipeline" /></a>
+  &nbsp;
+  <a href="https://www.etherift.website/en"><img src="./assets/card-chronicles.svg" width="49%" alt="Chronicles-OJ — UNTAN Official Online Judge" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.etherift.website/en"><img src="./assets/card-regtee.svg" width="49%" alt="REGtee Cloud — Proxmox VE IaaS/PaaS Platform" /></a>
+  &nbsp;
+  <a href="https://github.com/etherift/Volta-Trai-Miner"><img src="./assets/card-volta.svg" width="49%" alt="Volta-Trai-Miner — CUDA / GPU Systems Engine" /></a>
+</p>
+
+> *Most backend architecture and production systems work is private / under NDA.*
+
+---
+
+<p align="center">
+  <img src="./assets/architecture-lab.svg" width="880" alt="Animated distributed systems pipeline: Client, Go Gateway, RabbitMQ, Worker Pool, PostgreSQL & Valkey" />
+</p>
+
+<p align="center">
+  <img src="./assets/tech-stack.svg" width="880" alt="Technical Arsenal across Languages, Data & Caching, Messaging & Infra, and AI/RAG & GPU" />
 </p>
 
 ---
 
-## 📈 Activity Graph
+### `// OPEN-SOURCE & WRITING`
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Etherift&theme=github-compact&hide_border=true&bg_color=0d1117&color=00f5ff&line=7fff00&point=ff00aa&area=true&area_color=00f5ff)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <a href="https://github.com/meshery/meshery/pull/22910"><img src="./assets/card-meshery.svg" width="49%" alt="Meshery Open-Source Contributor — Merged PR #22910" /></a>
+  &nbsp;
+  <a href="https://www.etherift.website/en"><img src="./assets/card-homelab.svg" width="49%" alt="Dedicated Server Homelab Build — Engineering Deep Dive" /></a>
+</p>
 
 ---
 
+### `// TELEMETRY & ACTIVITY`
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a0f,50:00f5ff,100:050a0f&height=80&section=footer"/>
+  <img src="./assets/stats-card.svg" width="880" alt="Self-hosted live GitHub metrics for @etherift" />
 </p>
 
-<p align="center"><code>> Building systems that scale, one commit at a time.</code></p>
+<p align="center">
+  <img src="./assets/github-contribution-grid-snake-dark.svg" width="880" alt="Animated GitHub contribution grid snake for @etherift" />
+</p>
+
+---
+
+<p align="center">
+  <img src="./assets/footer.svg" width="880" alt="Building systems that scale, one commit at a time." />
+</p>
